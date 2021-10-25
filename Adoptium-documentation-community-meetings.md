@@ -13,7 +13,4 @@ The meetings are open for everyone :) If you want to contribute to the Adoptium 
 **We use Google meet for the meetings and you can simply join by [clicking on this link](https://meet.google.com/vef-thgd-okf).**
 
 # 📄 Meetings
-The list contain all meetings that we did so far and the next scheduled ones:
-
-- [Documentation Community Meeting - 25 Oct 2021](https://github.com/adoptium/documentation/issues/29)
-- [Documentation Community Meeting - 11 Oct 2021](https://github.com/adoptium/documentation/issues/27)
+A list of all meetings that we did so far and the next scheduled ones can be found [here](https://github.com/adoptium/documentation/issues?q=label%3Acommunity-meeting+).
