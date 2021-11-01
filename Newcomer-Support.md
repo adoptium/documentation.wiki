@@ -1,3 +1,5 @@
 We at Adoptium assume that this project is a very good opportunity to start open source contribution. Therefore we always provide several "good first" issues. All this issues are labeled by the "good first issue" label. You can find the issues here:
 - [Good first issues of documentation repository](https://github.com/adoptium/documentation/contribute)
 - [Good first issues of documentation-services repository](https://github.com/adoptium/documentation-services/contribute)
+
+Since Adoptium is a top-level project of the [Eclipse Foundation](https://www.eclipse.org/) contributor must (digitally) sign the [Eclipse Contributor Agreement (ECA)](https://www.eclipse.org/legal/ECA.php).More information can be found [here](https://github.com/adoptium/documentation/blob/main/documentation-documentation/eca-sign-off.adoc).
